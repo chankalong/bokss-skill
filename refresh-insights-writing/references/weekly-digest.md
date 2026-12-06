@@ -1,6 +1,6 @@
-# Weekly digest — 2026-11-08 → 2026-11-14 (HKT)
+# Weekly digest — 2026-11-29 → 2026-12-05 (HKT)
 
-Window: 7 days ending **2026-11-14**. Sunday incremental distill; no full-text archive in skill.
+Window: 7 days ending **2026-12-05**. Sunday incremental distill; no full-text archive in skill.
 
 ## Method
 
@@ -8,74 +8,83 @@ Distillation corpus = **all listed Insights** + **GA4** organic weights (not las
 See [corpus-index.md](corpus-index.md) + [corpus-index.csv](corpus-index.csv).
 
 Data source: GA4 property `298556736`, metrics `organicGoogleSearchClicks` / `organicGoogleSearchImpressions`, dimension `landingPagePlusQueryString` contains `/insights`.
-28d window: **2026-10-18 → 2026-11-14**.
+28d window: **2026-11-08 → 2026-12-05**.
 
 ## New / notable Insights
 
 | Date (list) | Slug | Type | One-line pattern |
 |-------------|------|------|------------------|
-| 2026-11-10 | `working-carers-respite-guide-EAP` | Re:Fresh Plus 深度專欄 | 在職照顧者日常場景開場 → 定義雙重角色／無形牽掛 → 照顧者倦怠警號 → 界線／把不好意思變成謝謝／允許休息 |
+| 2026-12-03 | `purpose-anxiety-meaning-of-life-creation-guide` | 標準熱話科普 | 年末回顧場景開場 → 定義目的焦慮（Purpose Anxiety／Larissa Rainey）→ 拆「一定要找到偉大使命」迷思 → 意義可隨階段改變、由小目標聚沙成塔 → 意義不是找到而是慢慢創造 |
+| 2026-12-02 | `workplace-middle-manager-selfcare-mentalhealth-EAP` | Re:Fresh Plus 深度專欄 | 中層夾縫雙向壓力開場 → 自我照顧是續航力／能力值而非奢侈品 → 三策略（重定義為工作能力、區分可控與不可控、爭取企業結構性支持）→ 收束「不是自私而是團隊穩定條件」 |
 
-EN twin: **none** (`/en/insights/working-carers-respite-guide-EAP` 404). Unprefixed `/insights/<slug>` returns 200 and is still zh-hant. Byline: 張家瑛 Kiwi（本處輔導心理學家）. Listing cat: 工作與財務管理.
+EN twins: **none** for both (`/en/insights/<slug>` 404). Unprefixed `/insights/<slug>` returns 200 and is still zh-hant; canonical is `/tc/`.
+
+- `purpose-anxiety-meaning-of-life-creation-guide`: byline 李智智@Re:Fresh. Listing cat: 個人成長. Subtype: 個人成長／情緒機制（evergreen）. **Path already in the corpus** (indexed date 2025-12-30, same title). Listing date on this scrape is 2026-12-03. Not a new unique row; metrics refreshed. Organic 7d: 0 clicks / 72 imps. Organic 28d: 1 click / 303 imps. weight_28d **1.771**. 28d shows 1 click while 7d shows 0 clicks / 72 imps; both figures are as returned.
+- `workplace-middle-manager-selfcare-mentalhealth-EAP`: byline 陳展弘Erwin（組織心理學家）. Listing cat: 工作與財務管理. Plus column, not a 標準 subtype. **New row.** No organic row in either window (clicks=0, imps=0, weight_28d=0).
 
 ## GA4 organic (property `298556736`)
 
-Site Insights totals — **7d:** 312 clicks / 35,082 imps; **28d:** 1,392 / 169,213.
+Site Insights totals — **7d:** 318 clicks / 40,337 imps; **28d:** 1,499 / 194,845.
 
-Prior Sunday window (ending 2026-11-07, continuity only): 7d 267 / 34,679; 28d 1,341 / 166,148.
+Prior Sunday window (ending 2026-11-28, continuity only): 7d 283 / 39,647; 28d 1,500 / 194,057.
 
 ### Top Insights landings by organic clicks (7d)
 
-Date range: **2026-11-08 → 2026-11-14**.
+Date range: **2026-11-29 → 2026-12-05**.
 
 | Landing | Clicks | Impressions |
 |---------|-------:|------------:|
-| `/tc/insights/Inner-child` | 20 | 623 |
-| `/tc/insights/5-Love-Languages` | 19 | 2,743 |
-| `/tc/insights/highly-sensitive-people` | 14 | 2,767 |
-| `/tc/insights/AutomaticThoughts` | 13 | 289 |
-| `/tc/insights/amygdala-hijack` | 11 | 1,094 |
-| `/tc/insights/caregivers` | 11 | 183 |
-| `/tc/insights/investment-2024` | 10 | 471 |
-| `/tc/insights/should-i-resign-2024` | 9 | 200 |
-| `/tc/insights/Extrovert-Introvert` | 6 | 1,990 |
-| `/tc/insights/once-in-a-lifetime` | 6 | 1,232 |
+| `/tc/insights/5-Love-Languages` | 27 | 2,530 |
+| `/tc/insights/Inner-child` | 14 | 675 |
+| `/tc/insights/highly-sensitive-people` | 11 | 3,769 |
+| `/tc/insights/family-therapy-concepts` | 11 | 338 |
+| `/tc/insights/should-i-resign-2024` | 11 | 209 |
+| `/tc/insights/hk_overcoming-emotional-numbness-meaning-therapy` | 10 | 740 |
+| `/tc/insights/positive_quotes` | 9 | 1,535 |
+| `/tc/insights/AutomaticThoughts` | 9 | 313 |
+| `/tc/insights/caregivers` | 7 | 294 |
+| `/tc/insights/hk-junior-adult-maturity-anxiety-refresh` | 7 | 182 |
 
-### Top Insights landings by organic clicks (28d)
+### Top Insights landings by organic clicks / weight (28d)
 
-Date range: **2026-10-18 → 2026-11-14**. Weight = clicks + 0.002×imps + 50×ctr.
+Date range: **2026-11-08 → 2026-12-05**. Weight = clicks + 0.002×imps + 50×ctr.
 
 | Landing | Clicks | Impressions | weight_28d |
 |---------|-------:|------------:|----------:|
-| `/tc/insights/5-Love-Languages` | 94 | 12,929 | 120.222 |
-| `/tc/insights/Inner-child` | 82 | 3,316 | 89.868 |
-| `/tc/insights/highly-sensitive-people` | 74 | 16,590 | 107.403 |
-| `/tc/insights/caregivers` | 50 | 889 | 54.590 |
-| `/tc/insights/AutomaticThoughts` | 48 | 1,337 | 52.469 |
-| `/tc/insights/amygdala-hijack` | 45 | 5,264 | 55.955 |
-| `/tc/insights/family-therapy-concepts` | 36 | 1,130 | 39.853 |
-| `/tc/insights/should-i-resign-2024` | 34 | 1,017 | 37.706 |
-| `/tc/insights/procrastination-2024` | 32 | 2,800 | 38.171 |
-| `/tc/insights/hong-kong-art-therapy-stress-relief-refresh` | 30 | 822 | 33.469 |
+| `/tc/insights/5-Love-Languages` | 105 | 13,592 | 132.570 |
+| `/tc/insights/Inner-child` | 109 | 3,645 | 117.785 |
+| `/tc/insights/highly-sensitive-people` | 73 | 17,986 | 109.175 |
+| `/tc/insights/AutomaticThoughts` | 57 | 1,429 | 61.852 |
+| `/tc/insights/caregivers` | 56 | 1,401 | 60.801 |
+| `/tc/insights/amygdala-hijack` | 36 | 4,672 | 45.729 |
+| `/tc/insights/investment-2024` | 40 | 2,119 | 45.182 |
+| `/tc/insights/should-i-resign-2024` | 36 | 939 | 39.795 |
+| `/tc/insights/positive_quotes` | 25 | 7,199 | 39.572 |
+| `/tc/insights/family-therapy-concepts` | 30 | 1,276 | 33.728 |
 
 ### Notes for writers / SEO desk
 
-- Site organic clicks rose vs last Sunday (7d 267→312; 28d 1,341→1,392); impressions also up slightly (7d 34,679→35,082; 28d 166,148→169,213). Traffic movement alone is not a gold-card swap.
-- 7d/28d leaders remain evergreen construct pages（五愛、內在小孩、HSP、照顧者、Automatic Thoughts、杏仁核）.
-- New URL `working-carers-respite-guide-EAP`: **0** clicks / **3** imps (7d and 28d).
-- `sychology-effective-apology-relationship-repair-refresh-hk`: 0 clicks / 5 imps (7d and 28d).
-- `scam-victim-psychology-cognitive-dissonance-refresh-hk`: **no organic rows** in either window.
-- `off-duty-work-messages-3-tips-EAP`: 0 clicks / 1 imp (7d); 0 clicks / 7 imps (28d).
-- Gold Layer A/B paths **unchanged**. Layer A top-3 標準 remain 五愛 / HSP / 內在小孩 (HSP still ahead of 內在小孩 by 28d weight, same order nuance as last week). Plus coverage slot remains `deal-with-toxic-coworkers-3-ways` (6/212, w=7.839). 日子 coverage slot remains `midlife-crisis-fathers-stress-guide` (6/484, w=7.588); `hong-kong-mean-culture-australia-dairy-company` is still heavier (16/1,978, w=20.360) but this gap is pre-existing, not a new coverage change.
+- Versus the prior Sunday window (ending 2026-11-28): 7d clicks 283→318 and impressions 39,647→40,337; 28d clicks 1,500→1,499 and impressions 194,057→194,845. Traffic movement alone is not a gold-card swap.
+- 7d/28d leaders remain evergreen construct pages（五愛、內在小孩、HSP、Automatic Thoughts、照顧者、杏仁核）. Inner-child is now ahead of HSP on 28d weight.
+- Site listing 311→312. Corpus unique paths **314→315**. `purpose-anxiety-meaning-of-life-creation-guide` was already a row (2025-12-30); the listing date is now 2026-12-03. The only new path is `workplace-middle-manager-selfcare-mentalhealth-EAP`.
+- `purpose-anxiety-meaning-of-life-creation-guide`: 7d 0/72; 28d 1/303; weight_28d 1.771. Too light for a gold-card change.
+- `workplace-middle-manager-selfcare-mentalhealth-EAP`: no organic row (0/0). Too light for a gold-card change.
+- `working-carers-respite-guide-EAP`: 7d 0/1; 28d 0/13 (weight_28d 0.026).
+- `sychology-effective-apology-relationship-repair-refresh-hk`: 7d 4/74; 28d clean path 5/283 plus the UTM landing’s 0 clicks / 12 imps → **5 clicks / 295 imps** (weight_28d 6.437). No separate corpus row for the query-string URL.
+- `scam-victim-psychology-cognitive-dissonance-refresh-hk`: 7d 1/132; 28d 7/393 (weight_28d 8.677).
+- `off-duty-work-messages-3-tips-EAP`: 7d 0/10; 28d 0/18 (weight_28d 0.036).
+- Index and typo landings were not added as rows: `/tc/insights`, `/en/insights`, `/tc/insights_burnout`. Existing listing-miss / GA4-only rows stay, including `/tc/Insights/Chinese-medicine2804` (7d 1/172; 28d 11/839) and `/tc/Insights/comedy001` (7d 0/19; 28d 0/144). Paths with no row in this extract were set to 0 clicks / 0 imps / weight 0.
+- Gold Layer A/B paths **unchanged**. Layer A top-3 標準 remain 五愛 / 內在小孩 / HSP. **Inner-child now outranks HSP by 28d weight** (117.785 vs 109.175). Inner-child also has more 28d clicks (109) than 五愛 (105); 五愛 still leads on weight (132.570) because of impressions. Plus coverage slot remains `deal-with-toxic-coworkers-3-ways` (3/301, w=4.100). Some EAP-tagged URLs are heavier this window (`2026-hk-workplace-engagement-ai-eap-strategy` 3/25, w=9.050; `Workplace_Mindfulness` 1/9, w=6.574; `career-burnout-symptoms-management-guide-EAP` 5/264, w=6.475). That is not a new type-coverage change. 日子 coverage slot remains `midlife-crisis-fathers-stress-guide` (11/583, w=13.109); `hong-kong-mean-culture-australia-dairy-company` is still heavier (23/2,181, w=27.889). This gap is pre-existing, not a new coverage change.
 - Avg position not in this extract; leave corpus `avg_pos_*` blank.
 
 ## New Insights (this distill)
 
-- 2026-11-10: `/tc/insights/working-carers-respite-guide-EAP` — 【Re:Fresh Plus專屬內容】深度專欄 | 下班後，另一份工作才開始：給在職照顧者的喘息指南 (clicks_28d=0, clicks_7d=0, impressions=3)
+- 2026-12-02: `/tc/insights/workplace-middle-manager-selfcare-mentalhealth-EAP` — 【Re:Fresh Plus專屬內容】深度專欄 | 中層主管職場致勝術：自我照顧也是能力值 (clicks_28d=0, clicks_7d=0, no organic row)
+- Already indexed; listing date 2026-12-03: `/tc/insights/purpose-anxiety-meaning-of-life-creation-guide` — 年末易有目標焦慮（Purpose Anxiety）？ 找不到人生意義沒關係，走出這迷思便可以 (clicks_28d=1, impressions_28d=303, clicks_7d=0, impressions_7d=72, weight_28d=1.771)
 
 ## Weight leaders (28d organic clicks) — skill focus
 
-Evergreen construct pages still lead: 五愛的語言、高敏感、內在小孩、照顧者、Automatic Thoughts、杏仁核劫持、家庭治療、辭職決策、拖延自測等。
+Evergreen construct pages still lead: 五愛的語言、內在小孩、高敏感、Automatic Thoughts、照顧者、杏仁核劫持、投資十誡、辭職決策、抗負金句、家庭治療。內在小孩本週以 28 日權重超過高敏感，仍低於五愛。
 
 ## Maintenance
 
