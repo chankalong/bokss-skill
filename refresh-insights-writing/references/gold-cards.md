@@ -98,12 +98,12 @@ Patterns only — **no full text**. Weights from [corpus-index.csv](corpus-index
 - **Shape (distill):** Caregiver fatigue scene → 五感 grounding protocol → short timed practice
 - **Why gold:** Subtype exemplar — 唔同 Layer A
 
-### 10. 個人成長 想太多、鑽牛角尖？ 9個思想陷阱令你遠離快樂
+### 10. 個人成長 偉人給你5個抗負金句
 
-- **URL:** https://refresh.bokss.org.hk/tc/insights/AutomaticThoughts
+- **URL:** https://refresh.bokss.org.hk/tc/insights/positive_quotes
 - **Type:** 標準熱話科普
 - **Subtype:** 個人成長／情緒機制（evergreen）
-- **Weight_28d:** 77.408 (clicks=72, imps=1518, ctr=0.0474)
-- **Date (list):** 2023-02-03
-- **Shape (distill):** Cognitive distortions／思想陷阱 catalog → rumination hook → reframe steps
-- **Why gold:** Subtype exemplar — 唔同 Layer A
+- **Weight_28d:** 50.814 (clicks=38, imps=6255, ctr=0.0061)
+- **Date (list):** 2023-01-05
+- **Shape (distill):** Five attributed quotes (person/source → one line, often with English gloss) → happiness/negativity framed as something the reader can hold; quote-list evergreen, not a step-by-step mechanism piece
+- **Why gold:** Subtype exemplar — 唔同 Layer A; this window's highest non-Layer-A weight in 個人成長／情緒機制（evergreen）
